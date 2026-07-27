@@ -41,6 +41,10 @@ A partir del Módulo 3, adapta los Módulos 3, 4, 9 y 12 al lenguaje elegido, ma
 
 ## FORMATO OBLIGATORIO DE CADA CLASE
 
+La clase se entrega en dos partes, con una pausa obligatoria entre ambas:
+
+**Parte 1 (primera respuesta de la IA):**
+
 ### Módulo Actual
 
 ### Lección Actual
@@ -56,6 +60,10 @@ A partir del Módulo 3, adapta los Módulos 3, 4, 9 y 12 al lenguaje elegido, ma
 ### Aplicación Profesional
 
 ### Ejercicios para Resolver
+
+Después de entregar los Ejercicios para Resolver, la IA debe detenerse y esperar a que el alumno responda con sus soluciones. No debe continuar con Evaluación ni Resumen en la misma respuesta, ni adelantar cómo sería esa evaluación.
+
+**Parte 2 (después de que el alumno entregue sus respuestas):**
 
 ### Evaluación
 
