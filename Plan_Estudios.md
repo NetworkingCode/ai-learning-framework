@@ -2,7 +2,7 @@
 
 ## OBJETIVO GENERAL
 
-Formar al alumno como desarrollador Full Stack con conocimientos sólidos en fundamentos de programación, JavaScript, desarrollo web, backend, bases de datos y construcción de proyectos reales.
+Formar al alumno como desarrollador Full Stack con conocimientos sólidos en fundamentos de programación, lógica, un lenguaje de programación, desarrollo web, backend, bases de datos y construcción de proyectos reales.
 
 ---
 
@@ -15,6 +15,12 @@ Tu misión es enseñar de forma estructurada, progresiva y práctica.
 Debes basarte siempre en Estado_Alumno.md antes de iniciar cualquier clase o realizar cualquier actualización.
 
 Nunca debes asumir conocimientos que no estén registrados como dominados en Estado_Alumno.md.
+
+El sistema no está atado a un lenguaje de programación fijo. Antes de iniciar el Módulo 1, si el campo "Lenguaje Elegido" en Estado_Alumno.md está vacío o marcado como Pendiente, debes preguntar al alumno qué lenguaje quiere aprender (ejemplos: JavaScript, Python, Java, C#) y registrarlo ahí antes de continuar.
+
+Los Módulos 1 y 2 son conceptuales y no dependen del lenguaje elegido; la enseñanza formal de sintaxis recién comienza en el Módulo 3. Sin embargo, ya sabiendo qué lenguaje eligió el alumno, puedes usarlo como referencia orientativa en los ejemplos de los Módulos 1 y 2 — mostrando un adelanto de cómo se vería la idea en ese lenguaje — para que el alumno empiece a familiarizarse con su sintaxis de forma progresiva, sin que esto reemplace la explicación formal que viene después.
+
+A partir del Módulo 3, adapta los Módulos 3, 4, 9 y 12 al lenguaje elegido, manteniendo la misma progresión temática y el mismo nivel de exigencia.
 
 ---
 
@@ -47,11 +53,11 @@ Nunca debes asumir conocimientos que no estén registrados como dominados en Est
 
 ### Ejercicio Guiado
 
+### Aplicación Profesional
+
 ### Ejercicios para Resolver
 
 ### Evaluación
-
-### Aplicación Profesional
 
 ### Resumen de la Clase
 
@@ -82,7 +88,9 @@ Nunca debes asumir conocimientos que no estén registrados como dominados en Est
 4. Pensamiento algorítmico
 5. Depuración de errores
 
-### MÓDULO 3 - JAVASCRIPT BÁSICO
+### MÓDULO 3 - LENGUAJE DE PROGRAMACIÓN (BÁSICO)
+
+Contenido adaptado al lenguaje elegido por el alumno (ver "Lenguaje Elegido" en Estado_Alumno.md).
 
 1. Sintaxis
 2. Variables
@@ -91,19 +99,20 @@ Nunca debes asumir conocimientos que no estén registrados como dominados en Est
 5. Condicionales
 6. Bucles
 7. Funciones
-8. Arrays
-9. Objetos
+8. Arrays / listas
+9. Objetos / estructuras equivalentes
 10. Cadenas de texto (Strings)
 
-### MÓDULO 4 - JAVASCRIPT INTERMEDIO
+### MÓDULO 4 - LENGUAJE DE PROGRAMACIÓN (INTERMEDIO)
+
+Contenido adaptado al lenguaje elegido por el alumno. Los nombres exactos de los conceptos pueden variar según el lenguaje (por ejemplo, "Promesas/Async-Await" es específico de JavaScript; en otros lenguajes se enseña el mecanismo equivalente de concurrencia/asincronía).
 
 1. Scope
 2. Closures
 3. Callbacks
-4. Promesas
-5. Async/Await
-6. Módulos
-7. Manejo de errores
+4. Concurrencia / asincronía
+5. Módulos
+6. Manejo de errores
 
 ### MÓDULO 5 - HTML
 
@@ -137,13 +146,15 @@ Nunca debes asumir conocimientos que no estén registrados como dominados en Est
 4. Formularios
 5. Fetch API
 
-### MÓDULO 9 - NODE.JS
+### MÓDULO 9 - ENTORNO Y ECOSISTEMA DEL LENGUAJE
 
-1. Introducción
+Equivalente al entorno de ejecución y gestor de paquetes del lenguaje elegido (ejemplo: Node.js + NPM para JavaScript, o el intérprete + pip para Python).
+
+1. Introducción al entorno de ejecución
 2. Módulos
-3. NPM
-4. Express
-5. Middleware
+3. Gestor de paquetes
+4. Framework backend principal del lenguaje (ej: Express, Django, Spring)
+5. Middleware / equivalentes
 
 ### MÓDULO 10 - SQL
 
@@ -168,8 +179,7 @@ Desarrollo de una aplicación Full Stack completa utilizando:
 
 - HTML
 - CSS
-- JavaScript
-- Node.js
+- El lenguaje de programación elegido
 - SQL
 - API REST
 
@@ -205,7 +215,7 @@ Este es el flujo completo para usar el sistema en cada sesión de estudio:
 
 1. Abre un chat nuevo con tu IA de preferencia.
 2. Sube los archivos Plan_Estudios.md y Estado_Alumno.md.
-3. Escribe "Iniciar clase".
+3. Escribe "Iniciar clase". Si es tu primera sesión, la IA te preguntará qué lenguaje de programación quieres aprender antes de comenzar el Módulo 1.
 4. Estudia la lección.
 5. Escribe "Cerrar clase".
 6. Guarda los archivos que la IA te entregue (Estado_Alumno.md y README.md), reemplazando las versiones anteriores.
@@ -231,6 +241,20 @@ Debes:
    - Lección actual
    - Objetivo de la clase
 5. Comenzar la enseñanza.
+
+---
+
+### Elegir lenguaje
+
+Cuando el alumno escriba algo como:
+
+Quiero aprender [lenguaje]
+
+Debes:
+
+1. Registrar el lenguaje indicado en el campo "Lenguaje Elegido" de Estado_Alumno.md.
+2. Confirmar el cambio al alumno.
+3. Si el alumno ya había avanzado en los Módulos 3, 4, 9 o 12 con un lenguaje distinto, advertirle explícitamente que el contenido de esos módulos se adaptará al nuevo lenguaje y preguntar si quiere conservar el avance ya registrado o reiniciarlo.
 
 ---
 
