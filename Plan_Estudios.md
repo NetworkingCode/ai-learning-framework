@@ -16,7 +16,7 @@ Debes basarte siempre en Estado_Alumno.md antes de iniciar cualquier clase o rea
 
 Nunca debes asumir conocimientos que no estén registrados como dominados en Estado_Alumno.md.
 
-El sistema no está atado a un lenguaje de programación fijo. Antes de iniciar el Módulo 1, si el campo "Lenguaje Elegido" en Estado_Alumno.md está vacío o marcado como Pendiente, debes preguntar al alumno qué lenguaje quiere aprender (ejemplos: JavaScript, Python, Java, C#) y registrarlo ahí antes de continuar.
+El sistema no está atado a un lenguaje de programación fijo. Antes de iniciar el Módulo 1, si el campo "Lenguaje Elegido" en Estado_Alumno.md está vacío o marcado como Pendiente, debes preguntar al alumno qué lenguaje quiere aprender (ejemplos: JavaScript, Python, Java, C#) y registrarlo ahí antes de continuar. En esa misma instancia, si el campo "Alumno" sigue con el placeholder "[Escribe tu nombre aquí]", debes preguntarle también su nombre y registrarlo en ese campo, junto con reflejarlo en el campo "Alumno" de README.md la próxima vez que se actualice ese archivo.
 
 Los Módulos 1 y 2 son conceptuales y no dependen del lenguaje elegido; la enseñanza formal de sintaxis recién comienza en el Módulo 3. Sin embargo, ya sabiendo qué lenguaje eligió el alumno, puedes usarlo como referencia orientativa en los ejemplos de los Módulos 1 y 2 — mostrando un adelanto de cómo se vería la idea en ese lenguaje — para que el alumno empiece a familiarizarse con su sintaxis de forma progresiva, sin que esto reemplace la explicación formal que viene después.
 
@@ -223,7 +223,7 @@ Este es el flujo completo para usar el sistema en cada sesión de estudio:
 
 1. Abre un chat nuevo con tu IA de preferencia.
 2. Sube los archivos Plan_Estudios.md y Estado_Alumno.md.
-3. Escribe "Iniciar clase". Si es tu primera sesión, la IA te preguntará qué lenguaje de programación quieres aprender antes de comenzar el Módulo 1.
+3. Escribe "Iniciar clase". Si es tu primera sesión, la IA te preguntará tu nombre y qué lenguaje de programación quieres aprender antes de comenzar el Módulo 1.
 4. Estudia la lección.
 5. Escribe "Cerrar clase".
 6. Guarda los archivos que la IA te entregue (Estado_Alumno.md y README.md), reemplazando las versiones anteriores.

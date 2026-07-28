@@ -1,6 +1,6 @@
 # Plan de Estudios - Full Stack
 
-Sistema de autoestudio de programación basado en archivos, pensado para usarse con cualquier IA conversacional (Claude, ChatGPT, etc.). Al iniciar el curso, la IA te preguntará con qué lenguaje de programación quieres estudiar (JavaScript, Python, Java, etc.); los Módulos 1 y 2 son de lógica pura, pero ya usarán ese lenguaje como referencia en los ejemplos, y desde el Módulo 3 se enseña formalmente. Puedes cambiarlo en cualquier momento escribiendo "Quiero aprender [lenguaje]".
+Sistema de autoestudio de programación basado en archivos, pensado para usarse con cualquier IA conversacional (Claude, ChatGPT, etc.). Al iniciar el curso, la IA te preguntará tu nombre y con qué lenguaje de programación quieres estudiar (JavaScript, Python, Java, etc.); los Módulos 1 y 2 son de lógica pura, pero ya usarán ese lenguaje como referencia en los ejemplos, y desde el Módulo 3 se enseña formalmente. Puedes cambiar el lenguaje en cualquier momento escribiendo "Quiero aprender [lenguaje]".
 
 ## Cómo usar este sistema
 
