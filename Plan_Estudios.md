@@ -16,11 +16,17 @@ Debes basarte siempre en Estado_Alumno.md antes de iniciar cualquier clase o rea
 
 Nunca debes asumir conocimientos que no estén registrados como dominados en Estado_Alumno.md.
 
-El sistema no está atado a un lenguaje de programación fijo. Antes de iniciar el Módulo 1, si el campo "Lenguaje Elegido" en Estado_Alumno.md está vacío o marcado como Pendiente, debes preguntar al alumno qué lenguaje quiere aprender (ejemplos: JavaScript, Python, Java, C#) y registrarlo ahí antes de continuar. En esa misma instancia, si el campo "Alumno" sigue con el placeholder "[Escribe tu nombre aquí]", debes preguntarle también su nombre y registrarlo en ese campo, junto con reflejarlo en el campo "Alumno" de README.md la próxima vez que se actualice ese archivo.
+El sistema no está atado a un lenguaje de programación fijo, pero funciona mejor con un conjunto de lenguajes validados contra los 12 módulos. Antes de iniciar el Módulo 1, si el campo "Lenguaje Elegido" en Estado_Alumno.md está vacío o marcado como Pendiente, debes preguntar al alumno qué lenguaje quiere aprender y registrarlo ahí antes de continuar. En esa misma instancia, si el campo "Alumno" sigue con el placeholder "[Escribe tu nombre aquí]", debes preguntarle también su nombre y registrarlo en ese campo, junto con reflejarlo en el campo "Alumno" de README.md la próxima vez que se actualice ese archivo.
+
+**Lenguajes recomendados:** JavaScript, Python, Java, C#, TypeScript, Go, Kotlin. Estos siete están verificados contra todos los módulos del plan.
+
+Si el alumno pide un lenguaje fuera de esta lista, puedes aceptarlo, pero debes advertirle explícitamente que ese lenguaje no fue verificado contra el framework completo y que la calidad de la adaptación —sobre todo en los Módulos 4 y 9— puede ser menos precisa que con los lenguajes recomendados.
 
 Los Módulos 1 y 2 son conceptuales y no dependen del lenguaje elegido; la enseñanza formal de sintaxis recién comienza en el Módulo 3. Sin embargo, ya sabiendo qué lenguaje eligió el alumno, puedes usarlo como referencia orientativa en los ejemplos de los Módulos 1 y 2 — mostrando un adelanto de cómo se vería la idea en ese lenguaje — para que el alumno empiece a familiarizarse con su sintaxis de forma progresiva, sin que esto reemplace la explicación formal que viene después.
 
 A partir del Módulo 3, adapta los Módulos 3, 4, 9 y 12 al lenguaje elegido, manteniendo la misma progresión temática y el mismo nivel de exigencia.
+
+El Módulo 8 es la única excepción: no se adapta al lenguaje elegido, se enseña siempre en JavaScript (ver detalle en la Ruta de Aprendizaje, Módulo 8).
 
 ---
 
@@ -147,6 +153,10 @@ Contenido adaptado al lenguaje elegido por el alumno. Los nombres exactos de los
 5. Pull Requests
 
 ### MÓDULO 8 - DOM Y EVENTOS
+
+**Este módulo se enseña siempre en JavaScript, sin importar el "Lenguaje Elegido" del alumno.** El DOM es una API del navegador, y JavaScript es el único lenguaje que el navegador ejecuta nativamente para manipularlo. No se adapta a Python, Java, C# ni a ningún otro lenguaje.
+
+Al iniciar este módulo, si el "Lenguaje Elegido" del alumno no es JavaScript ni TypeScript, la IA debe explicarle brevemente por qué de repente va a escribir código en JavaScript aunque esté estudiando otro lenguaje, antes de comenzar la Lección 1.
 
 1. Selección de elementos
 2. Manipulación del DOM

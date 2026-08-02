@@ -5,8 +5,11 @@
 Alumno:
 [Escribe tu nombre aquí]
 
+Lenguaje Elegido:
+[Pendiente]
+
 Objetivo Principal:
-[Escribe tu objetivo, ejemplo: Convertirme en desarrollador Full Stack utilizando JavaScript, Node.js y SQL]
+[Escribe tu objetivo, ejemplo: Convertirme en desarrollador Full Stack utilizando mi lenguaje elegido y SQL]
 
 Fecha de Inicio:
 [AAAA-MM-DD]
@@ -66,7 +69,7 @@ Ninguno todavía.
 * Pensamiento algorítmico
 * Depuración de errores
 
-### Módulo 3 - JavaScript Básico
+### Módulo 3 - Lenguaje Elegido (Básico)
 
 * Sintaxis
 * Variables
@@ -79,13 +82,12 @@ Ninguno todavía.
 * Objetos
 * Cadenas de texto (Strings)
 
-### Módulo 4 - JavaScript Intermedio
+### Módulo 4 - Lenguaje Elegido (Intermedio)
 
 * Scope
 * Closures
 * Callbacks
-* Promesas
-* Async/Await
+* Concurrencia / asincronía
 * Módulos
 * Manejo de errores
 
@@ -121,13 +123,13 @@ Ninguno todavía.
 * Formularios
 * Fetch API
 
-### Módulo 9 - Node.js
+### Módulo 9 - Entorno y Ecosistema del Lenguaje Elegido
 
-* Introducción
+* Introducción al entorno de ejecución
 * Módulos
-* NPM
-* Express
-* Middleware
+* Gestor de paquetes
+* Framework backend principal del lenguaje
+* Middleware / equivalentes
 
 ### Módulo 10 - SQL
 
