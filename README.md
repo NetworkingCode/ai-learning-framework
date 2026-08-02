@@ -28,6 +28,7 @@ Recomendados y verificados contra los 12 módulos: **JavaScript, Python, Java, C
 ├── README.md            ← este archivo, es solo de este repositorio; el sistema genera el tuyo al cerrar cada clase
 ├── Plan_Estudios.md      ← reglas del profesor IA, no se toca
 ├── Estado_Alumno.md      ← tu progreso, se sube y se actualiza cada sesión
+└── LICENSE               ← términos de uso del proyecto (MIT), no es necesario que lo descargues.
 ```
 
 ## ⚠️ Sobre el README que la IA te va a generar
