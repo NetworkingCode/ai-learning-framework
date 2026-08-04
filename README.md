@@ -1,40 +1,73 @@
-# Framework de Autoestudio de Programación con IA
+# Plan de Estudios - Full Stack
 
-Sistema basado en archivos de texto para aprender programación Full Stack desde cero, guiado por una IA conversacional (Claude, ChatGPT, o cualquier otra). No depende de ninguna plataforma: todo el progreso vive en 3 archivos de texto plano que tú controlas.
+Sistema de autoestudio de programación basado en archivos, pensado para usarse con cualquier IA conversacional (Claude, ChatGPT, etc.). Al iniciar el curso, la IA te preguntará tu nombre y con qué lenguaje de programación quieres estudiar (JavaScript, Python, Java, etc.); los Módulos 1 y 2 son de lógica pura, pero ya usarán ese lenguaje como referencia en los ejemplos, y desde el Módulo 3 se enseña formalmente. Puedes cambiar el lenguaje en cualquier momento escribiendo "Quiero aprender [lenguaje]".
 
-## Qué es esto
+## Cómo usar este sistema
 
-En vez de un curso online cerrado, este proyecto es un **conjunto de instrucciones para que cualquier IA actúe como tu profesor**, siguiendo una ruta de 12 módulos (lógica, un lenguaje de programación, HTML/CSS, Git, bases de datos, APIs, proyecto final). La IA lee tu progreso desde un archivo, te hace clases, y actualiza ese archivo al final de cada sesión.
+1. Sube `Plan_Estudios.md` y `Estado_Alumno.md` a un chat nuevo con tu IA de preferencia.
+2. Escribe **"Iniciar clase"** para comenzar o continuar donde quedaste.
+3. Estudia la lección junto con la IA.
+4. Escribe **"Cerrar clase"** para que la IA evalúe la sesión.
+5. Guarda los archivos `Estado_Alumno.md` y `README.md` actualizados que te entregue, reemplazando los anteriores.
+6. Repite en tu próxima sesión.
 
-## Cómo usarlo
+Los detalles completos de esta mecánica y las reglas que sigue la IA están en `Plan_Estudios.md`.
 
-1. Descarga o clona este repositorio.
-2. Copia `Plan_Estudios.md` y `Estado_Alumno.md` a tu propia carpeta de trabajo.
-3. Abre un chat nuevo con tu IA de preferencia y sube esos 2 archivos.
-4. Escribe **"Iniciar clase"**. Si es tu primera sesión, la IA te preguntará tu nombre y con qué lenguaje quieres estudiar.
-5. Al terminar, escribe **"Cerrar clase"**. La IA te entrega `Estado_Alumno.md` actualizado y un `README.md` nuevo (resumen de tu progreso) — guarda ambos, reemplazando los anteriores.
-6. Repite desde el paso 3 en cada nueva sesión.
+---
 
-Las reglas completas de cómo enseña la IA están documentadas dentro de `Plan_Estudios.md`.
+## Estado Actual
 
-## Lenguajes soportados
+Alumno: [Escribe tu nombre aquí]
+Módulo: 1 - Fundamentos de Programación
+Lección: 1 - Qué es un algoritmo
+Estado: No iniciada
 
-Recomendados y verificados contra los 12 módulos: **JavaScript, Python, Java, C#, TypeScript, Go, Kotlin**. También puedes pedir otro lenguaje; la IA te avisará que no está verificado antes de continuar.
+---
 
-## Estructura del repositorio
+## Progreso General
 
+0% completado
+
+```text
+[░░░░░░░░░░░░░░░░░░░░] 0%
 ```
-.
-├── README.md            ← este archivo, es solo de este repositorio; el sistema genera el tuyo al cerrar cada clase
-├── Plan_Estudios.md      ← reglas del profesor IA, no se toca
-├── Estado_Alumno.md      ← tu progreso, se sube y se actualiza cada sesión
-└── LICENSE               ← términos de uso del proyecto (MIT), no es necesario que lo descargues.
-```
 
-## ⚠️ Sobre el README que la IA te va a generar
+---
 
-Cuando uses el sistema, al cerrar tu primera clase la IA te va a entregar un `README.md` nuevo (un resumen de tu progreso) además de tu `Estado_Alumno.md` actualizado. Ese archivo **es distinto a este** — este es la presentación del proyecto en GitHub; el que te genere la IA es tuyo, personal, y vas reemplazándolo sesión a sesión en tu propia carpeta de trabajo (no en este repositorio).
+## Temas Dominados
 
-## Licencia
+Ninguno todavía.
 
-MIT — puedes usar, copiar, modificar y distribuir este proyecto libremente, manteniendo el aviso de copyright original.
+---
+
+## Temas en Práctica
+
+Ninguno actualmente.
+
+---
+
+## Próximo Objetivo
+
+Lección 1: Qué es un algoritmo
+
+Comprender qué es un algoritmo y por qué es la base de todo programa.
+
+---
+
+## Estadísticas
+
+| Item                   | Valor          |
+| ---------------------- | -------------- |
+| Fecha de inicio        | [AAAA-MM-DD]   |
+| Horas de estudio       | 0              |
+| Clases completadas     | 0              |
+| Ejercicios completados | 0              |
+| Proyectos completados  | 0              |
+
+---
+
+## Hitos
+
+| Fecha        | Hito              |
+| ------------ | ----------------- |
+| [AAAA-MM-DD] | Inicio del curso   |
