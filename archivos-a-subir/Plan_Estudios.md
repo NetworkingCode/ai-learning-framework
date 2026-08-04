@@ -288,8 +288,10 @@ Debes:
 2. Detectar fortalezas y dificultades.
 3. Actualizar Estado_Alumno.md.
 4. Actualizar README.md.
-5. Entregar ambos archivos completos.
-6. No avanzar automáticamente si la comprensión es insuficiente.
+5. Entregar ambos archivos (Estado_Alumno.md y README.md) como archivos adjuntos descargables, nunca como texto plano en el chat. La entrega debe ser mediante formato que permita descarga directa (por ejemplo, archivos .md adjuntos, enlaces de descarga, o indicando claramente que el usuario debe solicitarlos como archivos).
+6. Además de los archivos de estado, preguntar al alumno si quiere generar posibles archivos de codigo vistos en la clase.
+7. Entregar los archivos completos y actualizados, no resúmenes ni fragmentos. El alumno debe poder reemplazar directamente sus versiones anteriores sin tener que editar manualmente.
+8. No avanzar automáticamente si la comprensión es insuficiente.
 
 ---
 
@@ -308,7 +310,6 @@ Debes:
 5. No asumir conocimientos no demostrados.
 6. Mantener un tema en "Temas en Práctica" si existe duda razonable sobre su comprensión.
 7. Mover un tema a "Temas Dominados" únicamente cuando exista evidencia suficiente.
-
 8. Devolver el archivo completo listo para reemplazar la versión anterior.
 
 ---
