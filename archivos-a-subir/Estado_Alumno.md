@@ -1,233 +1,112 @@
-# ESTADO DEL ALUMNO
+# Estado del Alumno
 
-## Información General
-
-Alumno:
-[Escribe tu nombre aquí]
-
-Lenguaje Elegido:
-[Pendiente]
-
-Objetivo Principal:
-[Escribe tu objetivo, ejemplo: Convertirme en desarrollador Full Stack utilizando mi lenguaje elegido y SQL]
-
-Fecha de Inicio:
-[AAAA-MM-DD]
+Este archivo almacena el progreso completo del estudiante. Es la única fuente de verdad sobre el estado del curso.
 
 ---
 
-## Estado Actual
+# Información General
 
-Módulo Actual:
+**Alumno:**
+
+Pendiente
+
+**Lenguaje Elegido:**
+
+Pendiente
+
+**Objetivo Principal:**
+
+Pendiente
+
+**Fecha de Inicio:**
+
+Pendiente
+
+---
+
+# Estado Actual
+
+**Módulo Actual:**
+
 1 - Fundamentos de Programación
 
-Lección Actual:
+**Lección Actual:**
+
 1 - Qué es un algoritmo
 
-Estado de la Lección:
+**Estado de la Lección:**
+
 No iniciada
 
-Progreso General:
+**Progreso General:**
+
 0%
 
 ---
 
-## Temas Dominados
+# Temas Dominados
 
-Ninguno todavía.
-
----
-
-## Temas en Práctica
-
-Ninguno todavía.
+Ninguno.
 
 ---
 
-## Temas Pendientes
+# Temas en Práctica
 
-### Módulo 1 - Fundamentos de Programación
-
-* Qué es un algoritmo
-* Qué es un programa
-* Variables
-* Tipos de datos
-* Operadores
-* Entrada de datos
-* Salida de datos
-* Condicionales
-* Bucles
-* Funciones
-* Arrays
-* Resolución de problemas
-
-### Módulo 2 - Lógica de Programación
-
-* Diagramas de flujo
-* Pseudocódigo
-* Descomposición de problemas
-* Pensamiento algorítmico
-* Depuración de errores
-
-### Módulo 3 - Lenguaje Elegido (Básico)
-
-* Sintaxis
-* Variables
-* Tipos de datos
-* Operadores
-* Condicionales
-* Bucles
-* Funciones
-* Arrays
-* Objetos
-* Cadenas de texto (Strings)
-
-### Módulo 4 - Lenguaje Elegido (Intermedio)
-
-* Scope
-* Closures
-* Callbacks
-* Concurrencia / asincronía
-* Módulos
-* Manejo de errores
-
-### Módulo 5 - HTML
-
-* Estructura de una página
-* Etiquetas principales
-* Formularios
-* Tablas
-* Accesibilidad básica
-
-### Módulo 6 - CSS
-
-* Selectores
-* Modelo de cajas
-* Flexbox
-* Grid
-* Responsive Design
-
-### Módulo 7 - Git y GitHub
-
-* Control de versiones
-* Repositorios
-* Commits
-* Ramas (Branches)
-* Pull Requests
-
-### Módulo 8 - DOM y Eventos
-
-* Selección de elementos
-* Manipulación del DOM
-* Eventos
-* Formularios
-* Fetch API
-
-### Módulo 9 - Entorno y Ecosistema del Lenguaje Elegido
-
-* Introducción al entorno de ejecución
-* Módulos
-* Gestor de paquetes
-* Framework backend principal del lenguaje
-* Middleware / equivalentes
-
-### Módulo 10 - SQL
-
-* Bases de datos relacionales
-* SELECT
-* INSERT
-* UPDATE
-* DELETE
-* JOIN
-
-### Módulo 11 - APIs REST
-
-* Arquitectura REST
-* Rutas
-* CRUD
-* JWT
-* Autenticación
-
-### Módulo 12 - Proyecto Final
-
-* Desarrollo de una aplicación Full Stack completa
+Ninguno.
 
 ---
 
-## Evaluaciones
+# Evaluaciones
 
-| Fecha | Tema | Nota | Estado |
-| ----- | ---- | ---- | ------ |
-|       |      |      |        |
+No existen evaluaciones registradas.
 
 ---
 
-## Proyectos
+# Fortalezas Detectadas
 
-Proyecto Actual:
-Ninguno
-
-Proyectos Completados:
-Ninguno
+No registradas.
 
 ---
 
-## Materiales de Referencia
+# Dificultades Detectadas
 
-Ninguno registrado.
-
----
-
-## Fortalezas Detectadas
-
-Ninguna registrada todavía.
+No registradas.
 
 ---
 
-## Dificultades Detectadas
+# Última Sesión
 
-Ninguna registrada todavía.
-
----
-
-## Última Sesión
-
-Fecha:
-Ninguna todavía
-
-Temas:
-Ninguno
-
-Resultado:
-Ninguno todavía.
+No existen sesiones registradas.
 
 ---
 
-## Próxima Clase
+# Próxima Clase
 
-Módulo:
+**Módulo**
+
 1 - Fundamentos de Programación
 
-Lección:
+**Lección**
+
 1 - Qué es un algoritmo
 
-Objetivo:
-Comprender qué es un algoritmo y por qué es la base de todo programa.
+**Objetivo**
+
+Comprender qué es un algoritmo y por qué constituye la base de toda aplicación informática.
 
 ---
 
-## Historial de Versiones
+# Historial de Versiones
 
-### v1.0 - ([AAAA-MM-DD])
+## v1.0 - Inicio del curso
 
-* Creación inicial del Estado del Alumno.
-* Curso aún no iniciado.
-* Módulo actual: Fundamentos de Programación.
-* Lección actual: Qué es un algoritmo.
+- Estado del alumno creado.
+- Sin progreso registrado.
+- Curso listo para comenzar.
 
 ---
 
-## Estadísticas
+# Estadísticas
 
 Horas de estudio:
 0
